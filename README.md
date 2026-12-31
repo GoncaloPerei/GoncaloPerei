@@ -1,28 +1,19 @@
-<div align="center">
+## Hi, I'm Gonçalo Pereira!
 
-# Hi, I'm Gonçalo Pereira 👋
-### Junior Full-Stack Developer | IT Student [@ Istec Porto](http://istec-porto.pt)
-
-[![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/goncalopereiraa/)
-[![](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_goncalopereiraa)
-[![](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/goncalopereiraa)
-
-
-</div>
+**Junior Full-Stack Developer** | 2nd-year Computer Engineering Student [@ISTEC Porto](http://istec-porto.pt)
 
 ---
 
-### ⚡ About Me
+### Experience
 
-- 🎓 Currently pursuing a Bachelor's degree in **Computer Engineering** at **ISTEC Porto**.
-- 🚀 Passionate about building scalable, user-centric web applications.
-- 🏗️ Deepening my expertise in **Laravel** and **Vue.js** for full-stack excellence.
-- 💬 Ask me about **React, Node.js, or Database Management**.
+**Software Developer @Info-eXe**
+- Maintaining and supporting billing systems for partner companies.
+- Managing projects for the development of external ERP modules and API integrations.
 
 ---
 
-### 📊 GitHub Analytics
+### About Me
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GoncaloPerei&theme=github_dark" width="100%" />
-</div>
+- Currently in the 2nd year of my Bachelor's degree in **Computer Engineering** at **ISTEC Porto**.
+- Deepening my expertise in **Laravel** and **Vue.js** to build scalable, user-centric web applications.
+- Ask me about **React, Node.js, API integrations, or Database Management**.
